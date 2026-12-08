@@ -8,8 +8,6 @@
   --color-bleu-lagon: #00CED1;
   --color-Blanc: #ffffff;
   --color-text: #0B2530;
-  --font-bold: 700;
-  --font-normal: 400;  
   --color-p: #5C6B73;
   --color-custom: #00CED1;  
   
@@ -64,6 +62,9 @@
   --container-content: 72rem;
   --radius-card: 1rem;
   --shadow-card: 0 12px 32px rgb(10 53 66 / 8%);
+  --shadow-card-hover: 0 18px 40px rgb(10 53 66 / 16%);
+  --radius-pill: 9999px;
+  --color-primary-soft: #9bd9e4;
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
